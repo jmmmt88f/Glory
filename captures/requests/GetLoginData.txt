@@ -1,0 +1,10 @@
+OB56 sanitized capture
+Method: POST
+Endpoint: /GetLoginData
+Host: clientbp.ppmainecoonghj.com
+ReleaseVersion: OB56
+Content-Type: application/x-www-form-urlencoded
+Request body: [REDACTED - encrypted account/session data omitted]
+Response: HTTP 200 OK
+Response body: [REDACTED - account identifiers and authentication/session material omitted]
+Note: Original binary capture is retained locally by the owner; this public copy omits account-specific data.
