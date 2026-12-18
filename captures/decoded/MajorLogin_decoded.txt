@@ -1,0 +1,16 @@
+MAJORLOGIN — OB56
+Endpoint: POST /MajorLogin
+Host: loginbp.ppmainecoonghj.com
+HTTP status: 200 OK
+Request body: 1808 bytes (binary/encrypted; not reversibly decoded from this capture alone)
+Response body: 1251 bytes (contains readable structured/protobuf data)
+
+Extractable response information:
+- Region: BD
+- Service/environment marker: live
+- Server domain: clientbp.ppmainecoonghj.com
+- Response includes session/JWT-style authentication material (omitted for safety).
+- Remaining binary fields require the game's matching schema/decoder.
+
+Conclusion:
+The response is partially interpretable, but the original request fields cannot be recovered reliably without the matching encryption routine/key and protocol schema.
