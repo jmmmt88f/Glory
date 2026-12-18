@@ -1,0 +1,71 @@
+{
+  "release_version": "OB56",
+  "client_version": "1.135.3",
+  "client_version_code": "2019121489",
+  "user_agent": "UnityPlayer/2018.4.12f1 (UnityWebRequest/1.0, libcurl/8.5.0-DEV)",
+  "unity_version": "2018.4.12f1",
+  "x_ga": "v1 1",
+  "content_type": "application/x-www-form-urlencoded",
+  "login_host": "loginbp.ppmainecoonghj.com",
+  "client_host": "clientbp.ppmainecoonghj.com",
+  "region": "BD",
+  "available_regions": [
+    "BD",
+    "ID",
+    "TW",
+    "US",
+    "NA",
+    "BR",
+    "SG",
+    "PK",
+    "VN",
+    "TH",
+    "SAC",
+    "IND",
+    "RU",
+    "EUROPE",
+    "ME"
+  ],
+  "endpoints": {
+    "major_login": "/MajorLogin",
+    "get_login_data": "/GetLoginData",
+    "request_join_clan": "/RequestJoinClan",
+    "quit_clan": "/QuitClan"
+  },
+  "servers": {
+    "field_14": "202.81.106.63:39698",
+    "field_16_event_url": "https://bdevent.ggpolarbear.com/",
+    "field_32": "202.81.106.105:39800",
+    "field_39_network_url": "https://bdnetwork.ggpolarbear.com/",
+    "field_44_idc": [
+      {
+        "region": "BD",
+        "idc": "IDC1",
+        "addr": "59.153.158.49:10013"
+      },
+      {
+        "region": "BD",
+        "idc": "IDC2",
+        "addr": "154.95.68.77:10013"
+      },
+      {
+        "region": "BD",
+        "idc": "IDC3",
+        "addr": "43.173.170.218:10011"
+      }
+    ],
+    "field_62_grtc": "ff.sdk.grtc.garenanow.com;ff.dr.grtc.garenanow.com;148.222.66.238,148.222.66.252",
+    "field_63_host": "gin.wildflamestudio.com",
+    "field_79_gateway": "https://sggigateway.ggblueshark.com/",
+    "field_92_vodka": "https://vodka.wildflamestudio.com",
+    "field_98": "CS_SG"
+  },
+  "sample_tokens": {
+    "get_login_data_bearer": "",
+    "clan_bearer": ""
+  },
+  "sample_payloads_hex": {
+    "request_join_clan": "DC282A2829947C024738987F6CECF73C",
+    "quit_clan": "8A0C1DDB0116A76B856EA033F7ED162D"
+  }
+}

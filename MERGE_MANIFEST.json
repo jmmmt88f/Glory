@@ -1,0 +1,120 @@
+{
+  "source": "OB56 uploads in this conversation",
+  "files": [
+    {
+      "path": "OB56_Merged_Summary.md",
+      "bytes": 750,
+      "sha256": "f970633a816aa65a44d79337f9b049dd9351a687ba1f124a7fc18b085d16507d"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1668,
+      "sha256": "c725faf926ca368cfd602ce14daaf895b55eef0df0ce04f40ccb2b05cdc1e7eb"
+    },
+    {
+      "path": "__pycache__/clan_client.cpython-313.pyc",
+      "bytes": 1451,
+      "sha256": "817fc0f697062829d27f6e39ff2e7eb38c1fa8424ee994b65c611ce3e14abdf2"
+    },
+    {
+      "path": "__pycache__/config_ob56.cpython-313.pyc",
+      "bytes": 2228,
+      "sha256": "71636741ad71a9cef1e0ffbba699941adee09f8cf9e3511a11a3aa98913bbb0a"
+    },
+    {
+      "path": "__pycache__/main.cpython-313.pyc",
+      "bytes": 2464,
+      "sha256": "ea97ee12c819bf3525fa90691ef3f9a51563c7142e70bf14a07fb524583da099"
+    },
+    {
+      "path": "captures/alternate_versions/GetLoginData_original.txt",
+      "bytes": 8866,
+      "sha256": "8711f7c93bc99effd615f57c6e4126ef306e4c8936362f740547b8a9739c9828"
+    },
+    {
+      "path": "captures/alternate_versions/QuitClan_original.txt",
+      "bytes": 656,
+      "sha256": "ef92c9180674598c0dddeee7d8a6754dc028aaf649ed8e510cb9dd7e11829101"
+    },
+    {
+      "path": "captures/alternate_versions/RequestJoinClan_original.txt",
+      "bytes": 613,
+      "sha256": "4e9b959eaf3aaecb3d079532a0d2e8569cca6fccc7a2e582847ba0cfe5c0ba6f"
+    },
+    {
+      "path": "captures/decoded/GetLoginData_decoded.txt",
+      "bytes": 1022,
+      "sha256": "426ef261f1d46251027544e9248febcada5d700c95b404a3d2258832589521d3"
+    },
+    {
+      "path": "captures/decoded/MajorLogin_decoded.txt",
+      "bytes": 725,
+      "sha256": "e9fbb63a9944724a6cb92b1a71c65e449fcbaffd3752c5436aee9964b13ad2f4"
+    },
+    {
+      "path": "captures/decoded/QuitClan_decoded.txt",
+      "bytes": 521,
+      "sha256": "936811505fd33602cf0dca5410d187125b622a0e8d060b9c9f17fba4ba888e53"
+    },
+    {
+      "path": "captures/decoded/RequestJoinClan_decoded.txt",
+      "bytes": 520,
+      "sha256": "cdc162e68da78fa5fed0dec840dcbfe44fd1ea06825486257d55d55f80c2b99c"
+    },
+    {
+      "path": "captures/requests/GetLoginData.txt",
+      "bytes": 8866,
+      "sha256": "8711f7c93bc99effd615f57c6e4126ef306e4c8936362f740547b8a9739c9828"
+    },
+    {
+      "path": "captures/requests/MajorLogin.txt",
+      "bytes": 9778,
+      "sha256": "387e807d680210623dc8e483386490062c970d3d6e22f401876e6076da7dea1b"
+    },
+    {
+      "path": "captures/requests/QuitClan.txt",
+      "bytes": 656,
+      "sha256": "ef92c9180674598c0dddeee7d8a6754dc028aaf649ed8e510cb9dd7e11829101"
+    },
+    {
+      "path": "captures/requests/RequestJoinClan.txt",
+      "bytes": 613,
+      "sha256": "4e9b959eaf3aaecb3d079532a0d2e8569cca6fccc7a2e582847ba0cfe5c0ba6f"
+    },
+    {
+      "path": "clan_client.py",
+      "bytes": 982,
+      "sha256": "79fc5e1575a58a2ad4b3a1e0d7046a1be50bc5573f29d1a136843f49a63cb51f"
+    },
+    {
+      "path": "config_ob56.py",
+      "bytes": 1431,
+      "sha256": "fca64f1f8ebf289e4d1c497629a0d3b78fc4c0fc34a92372c9b9109dc211d10a"
+    },
+    {
+      "path": "main.py",
+      "bytes": 1305,
+      "sha256": "323533427fdb22bffb169d8d3a198d46b04026683a196b45ffa0a02ac2b543d2"
+    },
+    {
+      "path": "ob56_config.json",
+      "bytes": 1846,
+      "sha256": "321ba0ab63fbf5c0960873ebee70a81d5343a4710b6fa5b7fabe20ae65890ecd"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 58,
+      "sha256": "2317e6842a5215cee4eb0b1302b97347803e7ca59e4b9116a1db862a404942dd"
+    },
+    {
+      "path": "tests/__pycache__/test_project.cpython-313.pyc",
+      "bytes": 3013,
+      "sha256": "e8340ee39eea7d9c944504fe55d3d3528f759cc119c8b09f8e5190d2f5f2bd78"
+    },
+    {
+      "path": "tests/test_project.py",
+      "bytes": 1145,
+      "sha256": "77fbc990e350ddd24fd5b1896a3b74027895edc2127a131a86cb72b4507bd666"
+    }
+  ]
+}
