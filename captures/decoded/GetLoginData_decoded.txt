@@ -1,0 +1,23 @@
+GETLOGINDATA — OB56
+Endpoint: POST /GetLoginData
+Host: clientbp.ppmainecoonghj.com
+HTTP status: 200 OK
+Request body: 1824 bytes (binary/encrypted)
+Response body: 1099 bytes (structured data represented in the source capture)
+
+Readable fields extracted:
+- Field 3: BD
+- Field 4: JXE_PMX
+- Field 14: server address (withheld)
+- Field 16: event-service URL (withheld)
+- Field 19: available region list: BD, ID, TW, US, NA, BR, SG, PK, VN, TH, SAC, IND, RU, EUROPE, ME
+- Field 32: server address (withheld)
+- Field 39: network-service URL (withheld)
+- Field 44: three BD server entries (addresses withheld)
+- Field 98: CS_SG
+- Field 100: BD
+
+Other fields contain account identifiers, timestamps, routing/configuration values, and authentication/session material. Sensitive identifiers and tokens are intentionally omitted.
+
+Conclusion:
+The response data is readable and its main region/configuration fields have been extracted. The encrypted request body cannot be decoded from these bytes alone.
