@@ -1,0 +1,10 @@
+QUITCLAN — OB56
+Endpoint: POST /QuitClan
+Host: clientbp.ppmainecoonghj.com
+HTTP status: 200 OK
+Request body length: 16 bytes
+Request body: [REDACTED - account-specific clan action payload omitted]
+Response body: empty (Content-Length: 0)
+
+Interpretation:
+The capture confirms an HTTP success response, but the empty response does not independently prove the in-game clan state. The payload is opaque binary data; recovering its fields requires the exact game protocol/schema and matching encoder/decoder.
