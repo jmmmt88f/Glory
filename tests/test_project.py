@@ -33,7 +33,7 @@ class ProjectTests(unittest.TestCase):
             content = path.read_text(encoding="utf-8")
             self.assertNotRegex(
                 content,
-                r"(?im)^Authorization\\s*:\\s*Bearer\\s+(?!\\[REDACTED)[A-Za-z0-9_.-]{20,}",
+                r"(?im)^Authorization\s*:\s*Bearer\s+(?!\[REDACTED)[A-Za-z0-9_.-]{20,}",
             )
 
 
