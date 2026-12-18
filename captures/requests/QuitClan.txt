@@ -1,0 +1,11 @@
+OB56 sanitized capture
+Method: POST
+Endpoint: /QuitClan
+Host: clientbp.ppmainecoonghj.com
+ReleaseVersion: OB56
+Content-Type: application/x-www-form-urlencoded
+Request body length: 16 bytes
+Request body: [REDACTED - account-specific clan action payload omitted]
+Response: HTTP 200 OK
+Response body: empty (Content-Length: 0)
+Note: HTTP success alone does not prove the in-game clan state.
