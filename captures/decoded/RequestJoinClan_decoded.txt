@@ -1,0 +1,10 @@
+REQUESTJOINCLAN — OB56
+Endpoint: POST /RequestJoinClan
+Host: clientbp.ppmainecoonghj.com
+HTTP status: 200 OK
+Request body length: 16 bytes
+Request body: [REDACTED - account-specific clan action payload omitted]
+Response body: empty (Content-Length: 0)
+
+Interpretation:
+The capture confirms an HTTP success response, but does not reveal the semantic result of the clan request. The payload is opaque binary data; recovering its fields requires the exact game protocol/schema and matching encoder/decoder.
